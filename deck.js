@@ -46,22 +46,8 @@ window.deck={
     {
       "track": "Introdução",
       "label": "Autor e obra",
-      "title": "O autor e a obra",
+      "title": "João Pinto Furtado",
       "source": "Biografia enviada pelo grupo; UFMG; DOU, 15 set. 2023",
-      "cards": [
-        [
-          "Autor do capítulo",
-          "João Pinto Furtado."
-        ],
-        [
-          "Livro coletivo",
-          "O Brasil Colonial, volume 3. Organização de João Fragoso e Maria de Fátima Gouvêa."
-        ],
-        [
-          "Biografia",
-          "Historiador da UFMG. Doutor em História Social pela USP (2000)."
-        ]
-      ],
       "details": [
         [
           "João Pinto Furtado",
@@ -76,7 +62,18 @@ window.deck={
           "Graduado em História pela UFMG (1987), mestre em Sociologia pela UFMG (1993) e doutor em História Social pela USP (2000), conforme a biografia enviada pelo grupo. Atua nos campos da História, Estudos Culturais e Sociologia, com pesquisas sobre cultura, historiografia e tempo presente."
         ]
       ],
-      "readingUrl": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=15%2F09%2F2023&jornal=529&pagina=40"
+      "readingUrl": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=15%2F09%2F2023&jornal=529&pagina=40",
+      "sub": "Autor do capítulo · História e historiografia",
+      "img": "joao-pinto-furtado.jpg",
+      "alt": "Retrato de João Pinto Furtado, identificado no relatório de gestão de 2010 da Fundep/UFMG.",
+      "caption": "João Pinto Furtado. Foto: Nidin Sanches/Agência Nitro. Fundep, Relatório de Gestão 2010, p. 11.",
+      "sourceUrl": "https://fundep.ufmg.br/strapi-media/uploads/Relatorio_de_Gestao_Fundep_2010_47adbff7c2.pdf#page=11",
+      "sourceLabel": "Consultar foto e identificação",
+      "textTitle": "Autor e trajetória",
+      "paragraphs": [
+        "Historiador da UFMG; doutor em História Social pela USP (2000).",
+        "Autor do capítulo em O Brasil Colonial, organizado por João Fragoso e Maria de Fátima Gouvêa."
+      ]
     },
     {
       "track": "Historiografia",
@@ -770,7 +767,8 @@ window.deck={
         "imagem-2",
         "imagem-3",
         "imagem-4",
-        "imagem-5"
+        "imagem-5",
+        "autor-retrato-2010"
       ]
     }
   ]

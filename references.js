@@ -52,5 +52,13 @@ window.referenceCatalog=[
     "url": "https://atlas.fgv.br/marcos/o-ouro-das-minas/midias/carlos-juliao-mineracao-de-diamantes-c-1770-fonte-carlos-juliao-xviii",
     "access": "3 dez. 2026",
     "note": "Uso na seção de Clarysse."
+  },
+  {
+    "id": "autor-retrato-2010",
+    "track": "Fontes visuais",
+    "body": "SANCHES, Nidin / Agência Nitro. Retrato de João Pinto Furtado. In: FUNDEP. <strong>Relatório de Gestão 2010</strong>. p. 11.",
+    "url": "https://fundep.ufmg.br/strapi-media/uploads/Relatorio_de_Gestao_Fundep_2010_47adbff7c2.pdf#page=11",
+    "access": "3 dez. 2026",
+    "note": "Retrato nominalmente identificado no relatório institucional. A biografia da época é histórica; a situação funcional foi atualizada com o DOU de 2023."
   }
 ];
