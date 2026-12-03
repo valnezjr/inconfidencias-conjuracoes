@@ -117,8 +117,8 @@ window.deck={
       "title": "A memória também é uma construção",
       "source": "FURTADO, 2014",
       "img": "tiradentes.jpg",
-      "alt": "Décio Villares. Retrato de Tiradentes. Museu da Inconfidência. Representação posterior aos acontecimentos.",
-      "caption": "Décio Villares. Retrato de Tiradentes. Museu da Inconfidência. Representação posterior aos acontecimentos.",
+      "alt": "Décio Rodrigues Villares. Tiradentes (atribuído), 1920. Museu da Inconfidência, registro 4667. Representação posterior aos acontecimentos.",
+      "caption": "Décio Rodrigues Villares. Tiradentes (atribuído), 1920. Museu da Inconfidência, registro 4667. Representação posterior aos acontecimentos.",
       "sourceUrl": "https://museudainconfidencia.acervos.museus.gov.br/acervo-museologico/pintura-retrato/",
       "sourceLabel": "Consultar acervo",
       "textTitle": "Chave de leitura",
@@ -258,7 +258,7 @@ window.deck={
       "img": "montesquieu.jpg",
       "alt": "Montesquieu. De l’Esprit des Loix, 1748, folha de rosto. Reprodução: Online Library of Liberty. Não é identificação do exemplar de Luís Vieira.",
       "caption": "Montesquieu. De l’Esprit des Loix, 1748, folha de rosto. Reprodução: Online Library of Liberty. Não é identificação do exemplar de Luís Vieira.",
-      "sourceUrl": "https://oll.libertyfund.org/titles/montesquieu-complete-works-vol-1-the-spirit-of-laws?html=true",
+      "sourceUrl": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg",
       "sourceLabel": "Consultar acervo",
       "textTitle": "Chave de leitura",
       "paragraphs": [
@@ -768,7 +768,9 @@ window.deck={
         "imagem-3",
         "imagem-4",
         "imagem-5",
-        "autor-retrato-2010"
+        "autor-retrato-2010",
+        "ufmg-aposentadoria-2023",
+        "otavio-material-2026"
       ]
     }
   ]
