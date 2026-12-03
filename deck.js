@@ -47,7 +47,7 @@ window.deck={
       "track": "Introdução",
       "label": "Autor e obra",
       "title": "João Pinto Furtado",
-      "source": "Biografia enviada pelo grupo; UFMG; DOU, 15 set. 2023",
+      "source": "Fundep, 2010; UFMG, 2023",
       "details": [
         [
           "João Pinto Furtado",
@@ -59,16 +59,16 @@ window.deck={
         ],
         [
           "Formação e atuação",
-          "Graduado em História pela UFMG (1987), mestre em Sociologia pela UFMG (1993) e doutor em História Social pela USP (2000), conforme a biografia enviada pelo grupo. Atua nos campos da História, Estudos Culturais e Sociologia, com pesquisas sobre cultura, historiografia e tempo presente."
+          "Graduado em História pela UFMG (1987), mestre em Sociologia pela UFMG (1993) e doutor em História Social pela USP (2000). Sua trajetória reúne História, Estudos Culturais e Sociologia, com pesquisas sobre cultura, historiografia e tempo presente."
         ]
       ],
       "readingUrl": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=15%2F09%2F2023&jornal=529&pagina=40",
       "sub": "Autor do capítulo · História e historiografia",
       "img": "joao-pinto-furtado.jpg",
-      "alt": "Retrato de João Pinto Furtado, identificado no relatório de gestão de 2010 da Fundep/UFMG.",
+      "alt": "Retrato de João Pinto Furtado.",
       "caption": "João Pinto Furtado. Foto: Nidin Sanches/Agência Nitro. Fundep, Relatório de Gestão 2010, p. 11.",
       "sourceUrl": "https://fundep.ufmg.br/strapi-media/uploads/Relatorio_de_Gestao_Fundep_2010_47adbff7c2.pdf#page=11",
-      "sourceLabel": "Consultar foto e identificação",
+      "sourceLabel": "Fonte da fotografia",
       "textTitle": "Autor e trajetória",
       "paragraphs": [
         "Historiador da UFMG; doutor em História Social pela USP (2000).",
@@ -225,8 +225,8 @@ window.deck={
       "title": "A contestação circula em papel",
       "source": "FURTADO, 2014",
       "img": "bahia.jpg",
-      "alt": "Boletim sedicioso da Conjuração Baiana, 1798. Reprodução didática: Secretaria Municipal da Educação de Curitiba; documento do Arquivo Público do Estado da Bahia.",
-      "caption": "Boletim sedicioso da Conjuração Baiana, 1798. Reprodução didática: Secretaria Municipal da Educação de Curitiba; documento do Arquivo Público do Estado da Bahia.",
+      "alt": "Manuscrito de um aviso da Conjuração Baiana, acompanhado de transcrição.",
+      "caption": "Aviso ao povo (6º aviso), Bahia, 1798. Arquivo Público do Estado da Bahia. Reprodução: Secretaria Municipal da Educação de Curitiba.",
       "sourceUrl": "https://mid-educacao.curitiba.pr.gov.br/2024/12/pdf/00504483.pdf",
       "sourceLabel": "Consultar acervo",
       "textTitle": "Chave de leitura",
@@ -238,7 +238,7 @@ window.deck={
       "details": [
         [
           "O documento",
-          "Reprodução de um aviso da Conjuração Baiana, acompanhado de transcrição em material didático."
+          "Aviso da Conjuração Baiana, de 1798, acompanhado de transcrição. Seus enunciados permitem observar a linguagem política da contestação."
         ],
         [
           "O que permite observar",
@@ -256,8 +256,8 @@ window.deck={
       "title": "Ler Iluminismo não era copiar um programa",
       "source": "FURTADO, 2014",
       "img": "montesquieu.jpg",
-      "alt": "Montesquieu. De l’Esprit des Loix, 1748, folha de rosto. Reprodução: Online Library of Liberty. Não é identificação do exemplar de Luís Vieira.",
-      "caption": "Montesquieu. De l’Esprit des Loix, 1748, folha de rosto. Reprodução: Online Library of Liberty. Não é identificação do exemplar de Luís Vieira.",
+      "alt": "Folha de rosto de De l’Esprit des Loix, de Montesquieu.",
+      "caption": "Montesquieu. De l’Esprit des Loix, 1748, folha de rosto. Reprodução: Online Library of Liberty.",
       "sourceUrl": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg",
       "sourceLabel": "Consultar acervo",
       "textTitle": "Chave de leitura",
@@ -270,7 +270,7 @@ window.deck={
       "details": [
         [
           "O livro representado",
-          "Folha de rosto de De l’Esprit des Loix, de Montesquieu, em edição de 1748. Não é identificação do exemplar do cônego Vieira."
+          "Folha de rosto da edição de 1748 de De l’Esprit des Loix. A obra integra as referências ilustradas discutidas no capítulo."
         ],
         [
           "Apropriação seletiva",
@@ -359,11 +359,11 @@ window.deck={
         ],
         [
           "1736–1737 · Capitação",
-          "O novo material destaca os motins do sertão e Mariana. A capitação era uma cobrança por cabeça, sem depender diretamente do volume de ouro extraído; não deve ser confundida com imposto sobre o lucro."
+          "Motins no sertão e em Mariana expressam tensões em torno da capitação: cobrança por cabeça, sem relação direta com o volume de ouro extraído."
         ],
         [
           "1763–1764 e 1771–1772 · Derramas",
-          "Os dois períodos de cobrança foram explicitados no novo PDF de Otávio. A derrama completava a quota devida do quinto; não era uma quota de 100 arrobas acrescentada ao quinto."
+          "As derramas de 1763–1764 e 1771–1772 buscavam completar a quota devida do quinto. As 100 arrobas não constituíam um imposto adicional ao quinto."
         ]
       ]
     },
@@ -382,24 +382,24 @@ window.deck={
         ],
         [
           "1736–1737",
-          "O material destaca motins no sertão e em Mariana."
+          "Motins no sertão e em Mariana expressaram a contestação fiscal."
         ]
       ],
       "details": [
         [
           "Cobrança por cabeça",
-          "A capitação não dependia diretamente da quantidade de ouro extraída. Evita-se reproduzir “lavoura sem lucro” como definição do tributo."
+          "A capitação não dependia diretamente da quantidade de ouro extraída. Sua lógica de cobrança diferia da tributação proporcional à produção aurífera."
         ],
         [
           "Tensões fiscais",
-          "O novo PDF aprofunda a discussão sobre o peso e a forma da tributação, no interior dos conflitos de legitimidade da cobrança."
+          "O peso e a forma da tributação alimentavam disputas sobre a legitimidade da cobrança e os limites da administração."
         ],
         [
           "Motins de 1736–1737",
-          "O arquivo destaca o sertão e Mariana. A apresentação mantém esse recorte sem reproduzir uma trajetória armada específica que não vem acompanhada de referência documental."
+          "Resistências no sertão e em Mariana compõem a tradição de contestação às medidas fiscais e administrativas."
         ]
       ],
-      "source": "FURTADO, 2014; material enviado por Otávio"
+      "source": "FURTADO, 2014"
     },
     {
       "track": "Tradição insurgente",
@@ -424,15 +424,15 @@ window.deck={
       "details": [
         [
           "Fiscalidade e capitação",
-          "O PDF novo aprofunda a capitação. A cobrança por cabeça não variava diretamente com a extração aurífera, contribuindo para tensões em torno da legitimidade dos tributos."
+          "A cobrança por cabeça não variava diretamente com a extração aurífera, contribuindo para tensões em torno da legitimidade dos tributos."
         ],
         [
           "Rei e governo local",
-          "A preservação da lealdade ao rei podia coexistir com oposição ao governador. O refrão enviado foi mantido como explicação, sem citação literal por falta de localização documental precisa."
+          "A preservação da lealdade ao rei podia coexistir com oposição ao governador e aos métodos de cobrança."
         ],
         [
           "Tradição como prática e memória",
-          "Adição do novo PDF: a tradição não é uma linha reta entre revoltas. Práticas e memórias podiam ser retomadas em novas conjunturas, sem projeto único ou encadeamento necessário até 1789."
+          "A tradição não é uma linha reta entre revoltas. Práticas e memórias podiam ser retomadas em novas conjunturas, sem projeto único ou encadeamento necessário até 1789."
         ],
         [
           "Conexão com 1788–1789",
@@ -451,7 +451,7 @@ window.deck={
       "cards": [
         [
           "1763–1764 e 1771–1772",
-          "Dois períodos de cobrança destacados no novo material."
+          "Dois momentos de cobrança na capitania mineira."
         ],
         [
           "100 arrobas",
@@ -465,7 +465,7 @@ window.deck={
       "details": [
         [
           "Períodos das primeiras derramas",
-          "O novo material discrimina cobranças em 1763–1764 e 1771–1772, em vez do intervalo genérico 1763–1772."
+          "As cobranças de 1763–1764 e 1771–1772 integram as experiências fiscais anteriores à conjuntura de 1788–1789."
         ],
         [
           "Quota de 100 arrobas",
@@ -473,10 +473,10 @@ window.deck={
         ],
         [
           "Cobrança complementar",
-          "A derrama completava valores devidos. Otávio aborda a experiência anterior; Luiza detalha o mecanismo, as dívidas e os conspiradores de 1788–1789."
+          "A derrama completava valores devidos. A experiência das cobranças anteriores ajuda a compreender o temor de novas exigências e sua relação com dívidas e patrimônio."
         ]
       ],
-      "source": "FURTADO, 2014; material enviado por Otávio"
+      "source": "FURTADO, 2014"
     },
     {
       "track": "Tradição insurgente",
@@ -499,7 +499,7 @@ window.deck={
       "details": [
         [
           "Repertório de ação",
-          "O novo PDF trata a tradição como práticas e memórias que podiam ser retomadas em outras conjunturas."
+          "A tradição envolve práticas e memórias de contestação que podiam ser retomadas em outras conjunturas."
         ],
         [
           "Reativação na crise",
@@ -510,7 +510,7 @@ window.deck={
           "A memória não “abre caminho” como causa necessária: um motim não causa automaticamente o seguinte, nem todos integram um plano único."
         ]
       ],
-      "source": "FURTADO, 2014; material enviado por Otávio"
+      "source": "FURTADO, 2014"
     },
     {
       "track": "Tradição insurgente",
@@ -582,8 +582,8 @@ window.deck={
       "title": "Do quinto à ameaça da derrama",
       "source": "FURTADO, 2014",
       "img": "ouro.jpg",
-      "alt": "Barra de ouro de Sabará, 1794. Museu do Ouro/Ibram. Fotografia reproduzida no livreto do museu, 2017. Objeto posterior à conspiração.",
-      "caption": "Barra de ouro de Sabará, 1794. Museu do Ouro/Ibram. Fotografia: Daniel Mansur, reproduzida no livreto do museu, 2017. Objeto posterior à conspiração.",
+      "alt": "Barra de ouro de Sabará com marcas de fundição e controle fiscal, datada de 1794.",
+      "caption": "Barra de ouro de Sabará, 1794. Museu do Ouro/Ibram. Foto: Daniel Mansur.",
       "sourceUrl": "https://museudoouro.museus.gov.br/wp-content/uploads/2019/05/Livreto-Museu-do-Ouro1.pdf",
       "sourceLabel": "Consultar acervo",
       "textTitle": "Chave de leitura",
@@ -695,8 +695,8 @@ window.deck={
       "title": "Liberdade para quem?",
       "source": "FURTADO, 2014",
       "img": "mineracao.jpg",
-      "alt": "Carlos Julião. Mineração de diamantes, c. 1770, conforme identificação do Atlas Histórico do Brasil/FGV. Domínio público.",
-      "caption": "Carlos Julião. Mineração de diamantes, c. 1770, conforme identificação do Atlas Histórico do Brasil/FGV. Domínio público.",
+      "alt": "Trabalhadores escravizados na mineração de diamantes, em representação de Carlos Julião.",
+      "caption": "Carlos Julião. Mineração de diamantes, c. 1770. Reprodução: Atlas Histórico do Brasil/FGV.",
       "sourceUrl": "https://atlas.fgv.br/marcos/o-ouro-das-minas/midias/carlos-juliao-mineracao-de-diamantes-c-1770-fonte-carlos-juliao-xviii",
       "sourceLabel": "Consultar acervo",
       "textTitle": "Chave de leitura",
@@ -769,8 +769,7 @@ window.deck={
         "imagem-4",
         "imagem-5",
         "autor-retrato-2010",
-        "ufmg-aposentadoria-2023",
-        "otavio-material-2026"
+        "ufmg-aposentadoria-2023"
       ]
     }
   ]

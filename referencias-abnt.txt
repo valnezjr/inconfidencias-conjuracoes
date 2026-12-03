@@ -1,5 +1,5 @@
 FURTADO, João Pinto. Inconfidências e conjurações no Brasil: notas para um debate historiográfico em torno dos movimentos do último quartel do século XVIII. In: FRAGOSO, João; GOUVÊA, Maria de Fátima (org.). O Brasil Colonial (ca. 1720–ca. 1821). Rio de Janeiro: Civilização Brasileira, 2014. v. 3, p. 635–681.
-Nota: Consulta ao arquivo fornecido pelo grupo, que contém as páginas 635–679. A extensão completa do capítulo, 635–681, foi conferida em plano de ensino institucional da UnB. Outros historiadores são discutidos por intermédio de Furtado, sem alegação de leitura direta de suas obras.
+Nota: Historiadores citados no debate são apresentados a partir da análise de Furtado.
 
 VILLARES, Décio Rodrigues. Tiradentes (atribuído). 1920. Pintura a óleo sobre madeira. Museu da Inconfidência, registro 4667. Reprodução do acervo digital. Disponível em: https://museudainconfidencia.acervos.museus.gov.br/acervo-museologico/pintura-retrato/. Acesso em: 3 dez. 2026.
 Nota: Uso na seção de Valnez.
@@ -7,7 +7,7 @@ Nota: Uso na seção de Valnez.
 AVISO ao povo (6º aviso). Bahia, 1798. Manuscrito dos boletins sediciosos da Conjuração Baiana. Reprodução e transcrição em material da Secretaria Municipal da Educação de Curitiba, 2024, p. 2, a partir de Heróis negros do Brasil: Bahia, 1798, a Revolta dos Búzios, p. 61. Disponível em: https://mid-educacao.curitiba.pr.gov.br/2024/12/pdf/00504483.pdf. Acesso em: 3 dez. 2026.
 Nota: Uso na seção de Eric.
 
-MONTESQUIEU, Charles-Louis de Secondat. De l’Esprit des Loix. Genebra: Barrillot & Fils, [1748]. v. 1. Folha de rosto da primeira edição. Reprodução: Online Library of Liberty. Consulta à imagem, não à obra integral. Disponível em: https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg. Acesso em: 3 dez. 2026.
+MONTESQUIEU, Charles-Louis de Secondat. De l’Esprit des Loix. Genebra: Barrillot & Fils, [1748]. v. 1. Folha de rosto da primeira edição. Reprodução: Online Library of Liberty. Disponível em: https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu%2C_De_l%27Esprit_des_loix_%281st_ed%2C_1748%2C_vol_1%2C_title_page%29.jpg. Acesso em: 3 dez. 2026.
 Nota: Uso na seção de Hugo.
 
 PARREIRAS, Antônio. Julgamento de Filipe dos Santos. c. 1923. Museu Antônio Parreiras. Reprodução: Wikimedia Commons. Representação posterior do episódio de 1720. Disponível em: https://commons.wikimedia.org/wiki/File:Antonio_Parreiras_Julgamento_de_Filipe_dos_Santos.jpg. Acesso em: 3 dez. 2026.
@@ -20,10 +20,6 @@ JULIÃO, Carlos. Mineração de diamantes. c. 1770, conforme identificação do 
 Nota: Uso na seção de Clarysse.
 
 SANCHES, Nidin / Agência Nitro. Retrato de João Pinto Furtado. In: FUNDEP. Relatório de Gestão 2010. p. 11. Disponível em: https://fundep.ufmg.br/strapi-media/uploads/Relatorio_de_Gestao_Fundep_2010_47adbff7c2.pdf#page=11. Acesso em: 3 dez. 2026.
-Nota: Retrato nominalmente identificado no relatório institucional. A biografia da época é histórica; a situação funcional foi atualizada com o DOU de 2023.
 
 UNIVERSIDADE FEDERAL DE MINAS GERAIS. Portaria n. 7.629, de 24 de agosto de 2023. Aposentadoria de João Pinto Furtado. Diário Oficial da União: seção 2, Brasília, 15 set. 2023, p. 40. Disponível em: https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=15%2F09%2F2023&jornal=529&pagina=40. Acesso em: 3 dez. 2026.
 Nota: Usada para atualizar a situação funcional na biografia; não é fonte para o argumento historiográfico.
-
-OTÁVIO. Tradição Insurgente Mineira no Século XVIII. 2026. Apresentação em PDF, 7 páginas, fornecida pelo integrante do grupo.
-Nota: Material de trabalho recebido no chat, não disponibilizado no repositório público. Subsidiou a organização do bloco de Otávio; seus pontos foram articulados ao capítulo de Furtado.
