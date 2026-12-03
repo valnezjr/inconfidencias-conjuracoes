@@ -47,7 +47,7 @@ window.deck={
       "track": "Introdução",
       "label": "Autor e obra",
       "title": "O autor e a obra",
-      "source": "FURTADO, 2014",
+      "source": "Biografia enviada pelo grupo; UFMG; DOU, 15 set. 2023",
       "cards": [
         [
           "Autor do capítulo",
@@ -59,9 +59,24 @@ window.deck={
         ],
         [
           "Biografia",
-          "Espaço reservado para o material do grupo."
+          "Historiador da UFMG. Doutor em História Social pela USP (2000)."
         ]
-      ]
+      ],
+      "details": [
+        [
+          "João Pinto Furtado",
+          "Autor do capítulo estudado. Historiador que atuou no Departamento de História da FAFICH/UFMG como professor titular. Sua aposentadoria foi publicada no Diário Oficial da União em 15 de setembro de 2023."
+        ],
+        [
+          "Livro coletivo",
+          "O Brasil Colonial, volume 3, organizado por João Fragoso e Maria de Fátima Gouvêa. É importante distinguir os organizadores do livro do autor do capítulo."
+        ],
+        [
+          "Formação e atuação",
+          "Graduado em História pela UFMG (1987), mestre em Sociologia pela UFMG (1993) e doutor em História Social pela USP (2000), conforme a biografia enviada pelo grupo. Atua nos campos da História, Estudos Culturais e Sociologia, com pesquisas sobre cultura, historiografia e tempo presente."
+        ]
+      ],
+      "readingUrl": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=15%2F09%2F2023&jornal=529&pagina=40"
     },
     {
       "track": "Historiografia",
